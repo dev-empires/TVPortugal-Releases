@@ -19,9 +19,9 @@ Reprodutor de TV e Rádio em direto (Portugal e Espanha) para **Android, Android
 ### Principais características
 
 - **TV, Música e Rádios de Portugal e Espanha** com interface escura minimalista adaptada a qualquer ecrã (telemóvel vertical/horizontal, tablet e TV).
-- **Guia EPG integrado** com programação atual, seguinte e barra de progresso em direto.
-- **Controlo total da reprodução e da imagem:** zapping direto com teclado numérico (`0–9`), ordenação manual de **★ Favoritos**, opção para ocultar/restaurar canais, **formato de imagem** (incluindo *Ajustar sem bordas*), seleção de **faixas de áudio e legendas** e **janela flutuante (Picture-in-Picture / PiP)** em telemóvel e tablet.
-- **Modo Rádio em segundo plano** com controlos no ecrã de bloqueio e auscultadores Bluetooth.
+- **Guia EPG integrado** com programação atual, seguinte e barra de progresso em direto (ajustada automaticamente ao fuso horário do dispositivo).
+- **Controlo total da reprodução e da imagem:** zapping direto com teclado numérico (`0–9`), retrocesso/avanço de **`±5 s`** em TV, Música e Rádio (com buffer local de 60 s), ordenação manual de **★ Favoritos**, opção para ocultar/restaurar canais, **formato de imagem** (incluindo *Ajustar sem bordas*), seleção de **faixas de áudio e legendas** e **janela flutuante (Picture-in-Picture / PiP)** em telemóvel e tablet.
+- **Modo Rádio em segundo plano** com controlos completos (`⏮ · ↺5 · ⏸/▶ · ↻5 · ⏭`) no ecrã de bloqueio, painel de notificações, auscultadores Bluetooth, Android Auto e Wear OS.
 - **Suporte integrado de WireGuard (`.conf`):** túnel exclusivo para a aplicação (*split-tunneling*) com até **4 perfis** (Principal e Reserva para Portugal `PT-1`/`PT-2` e Espanha `ES-1`/`ES-2`), gestão automática por país e importação local ou via Wi-Fi (código QR).
 - **Atualizações integradas na aplicação:** deteção automática de novas versões e instalação direta em **Definições → Procurar atualizações**.
 - **Multilíngua:** Português, Español, English, Français, Deutsch e Italiano.
@@ -38,12 +38,14 @@ Reprodutor de TV e Rádio em direto (Portugal e Espanha) para **Android, Android
 
 | Ação | Comando de TV | Telemóvel / Tablet |
 | :--- | :--- | :--- |
-| Abrir lista de canais | `OK` ou `←` | Botão **Canais** ou deslizar a partir da margem |
-| Mudar de canal | `▲` / `▼` ou números `0–9` | Deslizar esquerda / direita |
-| Salto rápido na lista (`±15`) | `⏪` / `⏩` com a lista aberta | Deslizar na lista |
-| Controlos de reprodução (`⏯` / `±10 s` / direto) | Teclas multimédia (`⏯`, `⏪`, `⏩`) ou **Definições → Controlos de reprodução** | Controlos táteis no ecrã |
+| Mostrar / ocultar controlos e barra superior | — | Toque simples no ecrã |
+| Abrir lista de canais | `OK` ou `←` | Tocar no ecrã e premir **Canais** |
+| Mudar de canal (zapping) | `▲` / `▼`, `CH+` / `CH-` ou números `0–9` | Deslizar esquerda / direita |
+| Salto rápido na lista (`±15`) | `⏪` / `⏩`, `CH+` / `CH-` ou `Page Up` / `Page Down` (com a lista aberta) | Deslizar na lista |
+| Controlos de reprodução (`↺ 5` · `⏸/▶` · `↻ 5` / direto) | Teclas multimédia (`⏯`, `⏪`, `⏩`) ou **Definições → Controlos de reprodução** | Controlos táteis no ecrã (TV/Música) e cartão de Rádio (`⏮ · ↺5 · ⏸/▶ · ↻5 · ⏭`) |
 | Abrir guia EPG | `→` ou botão `GUIDE` / `INFO` | Botão **EPG** |
-| Abrir Definições | `OK` longo (ecrã inteiro) ou botão `⚙` | Botão `⚙` |
+| Abrir Definições | `OK` longo (ecrã inteiro), `MENU` / `SETTINGS` ou botão `⚙` | Botão `⚙` |
+| Selecionar grupo de canais | `MENU` / `SETTINGS` (com a lista aberta) | Seletor de grupos no topo da lista |
 | Favoritos, ordenar ou ocultar canal | `OK` longo sobre um canal na lista | Toque longo sobre um canal na lista |
 
 ### Configuração de VPN (opcional)
@@ -85,9 +87,9 @@ Reproductor de TV y Radio en directo (Portugal y España) para **Android, Androi
 ### Características principales
 
 - **TV, Música y Radios de Portugal y España** con interfaz oscura minimalista adaptada a cualquier pantalla (móvil vertical/horizontal, tablet y TV).
-- **Guía EPG integrada** con programación actual, siguiente y barra de progreso en directo.
-- **Control total de la reproducción y la imagen:** zapping directo con teclado numérico (`0–9`), orden manual de **★ Favoritos**, opción para ocultar/restaurar canales, **relación de aspecto** (incluido *Ajustar sin bordes*), selección de **pistas de audio y subtítulos** y **ventana flotante (Picture-in-Picture / PiP)** en móvil y tablet.
-- **Modo Radio en segundo plano** con controles en la pantalla de bloqueo y auriculares Bluetooth.
+- **Guía EPG integrada** con programación actual, siguiente y barra de progreso en directo (ajustada automáticamente a la zona horaria del dispositivo).
+- **Control total de la reproducción y la imagen:** zapping directo con teclado numérico (`0–9`), retroceso/avance de **`±5 s`** en TV, Música y Radio (con búfer local de 60 s), orden manual de **★ Favoritos**, opción para ocultar/restaurar canales, **relación de aspecto** (incluido *Ajustar sin bordes*), selección de **pistas de audio y subtítulos** y **ventana flotante (Picture-in-Picture / PiP)** en móvil y tablet.
+- **Modo Radio en segundo plano** con controles completos (`⏮ · ↺5 · ⏸/▶ · ↻5 · ⏭`) en la pantalla de bloqueo, panel de notificaciones, auriculares Bluetooth, Android Auto y Wear OS.
 - **Soporte integrado de WireGuard (`.conf`):** túnel exclusivo para la aplicación (*split-tunneling*) con hasta **4 perfiles** (Principal y Respaldo para Portugal `PT-1`/`PT-2` y España `ES-1`/`ES-2`), gestión automática por país e importación local o vía Wi-Fi (código QR).
 - **Actualizaciones integradas en la app:** detección automática de nuevas versiones e instalación directa desde **Ajustes → Buscar actualizaciones**.
 - **Multilenguaje:** Português, Español, English, Français, Deutsch e Italiano.
@@ -104,12 +106,14 @@ Reproductor de TV y Radio en directo (Portugal y España) para **Android, Androi
 
 | Acción | Mando de TV | Móvil / Tablet |
 | :--- | :--- | :--- |
-| Abrir lista de canales | `OK` o `←` | Botón **Canales** o deslizar desde el borde |
-| Cambiar de canal | `▲` / `▼` o números `0–9` | Deslizar izquierda / derecha |
-| Salto rápido en la lista (`±15`) | `⏪` / `⏩` con la lista abierta | Desplazar la lista |
-| Controles de reproducción (`⏯` / `±10 s` / directo) | Botones multimedia (`⏯`, `⏪`, `⏩`) o **Ajustes → Controles de reproducción** | Controles táctiles en pantalla |
+| Mostrar / ocultar controles y barra superior | — | Toque simple en la pantalla |
+| Abrir lista de canales | `OK` o `←` | Tocar la pantalla y pulsar **Canales** |
+| Cambiar de canal (zapping) | `▲` / `▼`, `CH+` / `CH-` o números `0–9` | Deslizar izquierda / derecha |
+| Salto rápido en la lista (`±15`) | `⏪` / `⏩`, `CH+` / `CH-` o `Page Up` / `Page Down` (con la lista abierta) | Desplazar la lista |
+| Controles de reproducción (`↺ 5` · `⏸/▶` · `↻ 5` / directo) | Botones multimedia (`⏯`, `⏪`, `⏩`) o **Ajustes → Controles de reproducción** | Controles táctiles en pantalla (TV/Música) y tarjeta de Radio (`⏮ · ↺5 · ⏸/▶ · ↻5 · ⏭`) |
 | Abrir guía EPG | `→` o botón `GUIDE` / `INFO` | Botón **EPG** |
-| Abrir Ajustes | `OK` largo (pantalla completa) o botón `⚙` | Botón `⚙` |
+| Abrir Ajustes | `OK` largo (pantalla completa), `MENU` / `SETTINGS` o botón `⚙` | Botón `⚙` |
+| Seleccionar grupo de canales | `MENU` / `SETTINGS` (con la lista abierta) | Selector de grupos en la parte superior de la lista |
 | Favoritos, ordenar u ocultar canal | `OK` largo sobre un canal en la lista | Toque largo sobre un canal en la lista |
 
 ### Configuración de VPN (opcional)
